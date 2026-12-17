@@ -1,8 +1,8 @@
 # Free Solana Hourly Bars Sprint entry
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e)
-[![rank](https://img.shields.io/badge/rank-pending-lightgrey)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e)
-[![reward](https://img.shields.io/badge/reward-%242.01-green)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e)
+[![make.fun · u-tidy-panda-57-1115-free-solana-e325f39e](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-free-solana-e325f39e)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/TvvT0712-nb/solana-bars-tidy/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-free-solana-e325f39e)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/TvvT0712-nb/solana-bars-tidy/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-free-solana-e325f39e)
 
 Bounty: https://make.fun/bounty/u-tidy-panda-57-1115-free-solana-e325f39e
 Owner repo: TvvT0712-nb/solana-bars-tidy (make.fun entry by @crisp-gecko-67-2885)
